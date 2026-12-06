@@ -1,0 +1,22 @@
+[
+ {
+  "region": "Trade winds 12N",
+  "span": 9.0,
+  "mass": 14.890931001739618,
+  "batt_kg": 4.226595761788835,
+  "hotel": 30.0,
+  "outage_mean": 4.3367579908675795,
+  "outage_p90": 5.719178082191781,
+  "p_full_year": 0.0
+ },
+ {
+  "region": "Subtropical 25N",
+  "span": 12.5,
+  "mass": 23.16372879632319,
+  "batt_kg": 7.424124571370496,
+  "hotel": 60.0,
+  "outage_mean": 4.822488584474886,
+  "outage_p90": 6.284246575342466,
+  "p_full_year": 0.0
+ }
+]

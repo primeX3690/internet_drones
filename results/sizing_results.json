@@ -1,0 +1,306 @@
+[
+ {
+  "scenario": "BASELINE",
+  "lat": 10,
+  "case": "solar only, hotel 60W",
+  "span": 20.75,
+  "mass": 68.67290330230972,
+  "P_prop": 227.7538096639045,
+  "V": 7.330661322645291,
+  "e_sol": 6922.605120946214,
+  "e_load": 6906.091431933707,
+  "batt_kg": 17.378073211075016,
+  "closed": true
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 10,
+  "case": "solar only, hotel 30W",
+  "span": 16.25,
+  "mass": 43.17020507354747,
+  "P_prop": 144.64034849440878,
+  "V": 7.396793587174349,
+  "e_sol": 4245.60990506572,
+  "e_load": 4191.368363865811,
+  "batt_kg": 10.546907320838804,
+  "closed": true
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 10,
+  "case": "solar + soaring saves 30%",
+  "span": 15.0,
+  "mass": 37.327926173179165,
+  "P_prop": 88.27895907132668,
+  "V": 7.462925851703407,
+  "e_sol": 3617.5611025412054,
+  "e_load": 3558.6950177118406,
+  "batt_kg": 8.95488615568012,
+  "closed": true
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 10,
+  "case": "solar + soaring saves 30%, hotel 30W",
+  "span": 11.75,
+  "mass": 24.615986051081194,
+  "P_prop": 60.30523031040609,
+  "V": 7.727454909819639,
+  "e_sol": 2219.7756876426447,
+  "e_load": 2167.325527449746,
+  "batt_kg": 5.453727634432368,
+  "closed": true
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 25,
+  "case": "solar only, hotel 60W"
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 25,
+  "case": "solar only, hotel 30W"
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 25,
+  "case": "solar + soaring saves 30%",
+  "span": 22.25,
+  "mass": 73.08948065854155,
+  "P_prop": 163.45100478369332,
+  "V": 7.066132264529058,
+  "e_sol": 5381.8622960435205,
+  "e_load": 5362.82411480864,
+  "batt_kg": 14.370966582166941,
+  "closed": true
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 25,
+  "case": "solar + soaring saves 30%, hotel 30W",
+  "span": 16.75,
+  "mass": 42.55179603452831,
+  "P_prop": 96.19036678660248,
+  "V": 7.132264529058117,
+  "e_sol": 3050.016392745785,
+  "e_load": 3028.56880287846,
+  "batt_kg": 8.115772609020707,
+  "closed": true
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 40,
+  "case": "solar only, hotel 60W"
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 40,
+  "case": "solar only, hotel 30W"
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 40,
+  "case": "solar + soaring saves 30%"
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 40,
+  "case": "solar + soaring saves 30%, hotel 30W"
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 50,
+  "case": "solar only, hotel 60W"
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 50,
+  "case": "solar only, hotel 30W"
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 50,
+  "case": "solar + soaring saves 30%"
+ },
+ {
+  "scenario": "BASELINE",
+  "lat": 50,
+  "case": "solar + soaring saves 30%, hotel 30W"
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 10,
+  "case": "solar only, hotel 60W",
+  "span": 10.0,
+  "mass": 18.073113050819764,
+  "P_prop": 50.28022886140494,
+  "V": 7.793587174348698,
+  "e_sol": 2710.6793936396907,
+  "e_load": 2646.7254926737187,
+  "batt_kg": 4.995045660193047,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 10,
+  "case": "solar only, hotel 30W",
+  "span": 8.0,
+  "mass": 13.591210879689037,
+  "P_prop": 41.00329200359364,
+  "V": 8.454909819639278,
+  "e_sol": 1734.8348119294023,
+  "e_load": 1704.0790080862475,
+  "batt_kg": 3.2160314613392407,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 10,
+  "case": "solar + soaring saves 30%",
+  "span": 9.25,
+  "mass": 16.159564171793367,
+  "P_prop": 32.2204570929253,
+  "V": 7.991983967935871,
+  "e_sol": 2319.3250561829605,
+  "e_load": 2213.290970230207,
+  "batt_kg": 4.177044233032499,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 10,
+  "case": "solar + soaring saves 30%, hotel 30W",
+  "span": 7.25,
+  "mass": 12.10222181859774,
+  "P_prop": 26.58496646946056,
+  "V": 8.785571142284569,
+  "e_sol": 1424.8008562818627,
+  "e_load": 1358.0391952670534,
+  "batt_kg": 2.5629661283226253,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 25,
+  "case": "solar only, hotel 60W",
+  "span": 12.5,
+  "mass": 23.16372879632319,
+  "P_prop": 58.39598284549573,
+  "V": 7.066132264529058,
+  "e_sol": 2863.7649797767363,
+  "e_load": 2841.5035882918974,
+  "batt_kg": 5.710865054900381,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 25,
+  "case": "solar only, hotel 30W",
+  "span": 10.0,
+  "mass": 16.670189899055014,
+  "P_prop": 44.476390816949575,
+  "V": 7.462925851703407,
+  "e_sol": 1832.809587057111,
+  "e_load": 1787.43337960679,
+  "batt_kg": 3.592390615876391,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 25,
+  "case": "solar + soaring saves 30%",
+  "span": 11.25,
+  "mass": 19.74513721965544,
+  "P_prop": 35.78419642651106,
+  "V": 7.264529058116232,
+  "e_sol": 2319.6496336191562,
+  "e_load": 2298.8207142362653,
+  "batt_kg": 4.620178886455239,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 25,
+  "case": "solar + soaring saves 30%, hotel 30W",
+  "span": 8.75,
+  "mass": 14.089255498316586,
+  "P_prop": 27.678729391860838,
+  "V": 7.859719438877756,
+  "e_sol": 1403.2448400906007,
+  "e_load": 1384.2895054046603,
+  "batt_kg": 2.7821504765485816,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 40,
+  "case": "solar only, hotel 60W",
+  "span": 23.25,
+  "mass": 60.71719051250344,
+  "P_prop": 146.82633386793887,
+  "V": 7.0,
+  "e_sol": 4978.460942842146,
+  "e_load": 4963.832012830533,
+  "batt_kg": 10.949629440067353,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 40,
+  "case": "solar only, hotel 30W",
+  "span": 17.5,
+  "mass": 35.86825334403224,
+  "P_prop": 86.8001300279766,
+  "V": 7.0,
+  "e_sol": 2820.494695332006,
+  "e_load": 2803.2031206714387,
+  "batt_kg": 6.1835362955987625,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 40,
+  "case": "solar + soaring saves 30%",
+  "span": 18.0,
+  "mass": 37.73043819135708,
+  "P_prop": 63.90158681139957,
+  "V": 7.0,
+  "e_sol": 2983.9682654288,
+  "e_load": 2973.6380834735896,
+  "batt_kg": 6.559495772368212,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 40,
+  "case": "solar + soaring saves 30%, hotel 30W",
+  "span": 13.5,
+  "mass": 23.206113527793775,
+  "P_prop": 39.574401477363935,
+  "V": 7.0,
+  "e_sol": 1678.4821493036998,
+  "e_load": 1669.7856354567343,
+  "batt_kg": 3.683350666448679,
+  "closed": true
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 50,
+  "case": "solar only, hotel 60W"
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 50,
+  "case": "solar only, hotel 30W"
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 50,
+  "case": "solar + soaring saves 30%"
+ },
+ {
+  "scenario": "OPTIMISTIC",
+  "lat": 50,
+  "case": "solar + soaring saves 30%, hotel 30W"
+ }
+]

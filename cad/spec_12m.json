@@ -1,0 +1,99 @@
+{
+ "span_m": 12,
+ "AR": 18,
+ "wing_area_m2": 8.0,
+ "sim_wing_area_m2": 8.0,
+ "root_chord_m": 0.889,
+ "tip_chord_m": 0.444,
+ "mac_m": 0.691,
+ "fuselage_len_m": 3.24,
+ "overall_length_m": 5.29,
+ "overall_span_m": 12.0,
+ "mass_kg": 31.7,
+ "battery_kWh": 4.9,
+ "solar_area_m2": 6.4,
+ "components": {
+  "wing structure": {
+   "kg": 4.42,
+   "x_m": 1.457
+  },
+  "fuselage+booms+tail": {
+   "kg": 2.71,
+   "x_m": 3.749
+  },
+  "solar skin": {
+   "kg": 4.7,
+   "x_m": 1.546
+  },
+  "avionics, radios, EO/IR pod, antennas": {
+   "kg": 3.67,
+   "x_m": 0.81
+  },
+  "motor, prop, ESC": {
+   "kg": 1.47,
+   "x_m": 4.899
+  },
+  "battery": {
+   "kg": 14.0,
+   "x_m": 0.434
+  }
+ },
+ "cg": {
+  "x_cg_m": 1.295,
+  "cg_pct_mac": 28.0,
+  "battery_x_m": 0.434,
+  "total_kg": 30.98
+ },
+ "mesh_checks": {
+  "wing_starboard": {
+   "volume_m3": 0.22602,
+   "watertight": true,
+   "triangles": 1960
+  },
+  "wing_port": {
+   "volume_m3": 0.22602,
+   "watertight": true,
+   "triangles": 1960
+  },
+  "fuselage": {
+   "volume_m3": 0.16186,
+   "watertight": true,
+   "triangles": 880
+  },
+  "eoir_pod": {
+   "volume_m3": 0.00171,
+   "watertight": true,
+   "triangles": 308
+  },
+  "boom_starboard": {
+   "volume_m3": 0.01296,
+   "watertight": true,
+   "triangles": 60
+  },
+  "boom_port": {
+   "volume_m3": 0.01296,
+   "watertight": true,
+   "triangles": 60
+  },
+  "vtail_starboard": {
+   "volume_m3": 0.00612,
+   "watertight": true,
+   "triangles": 456
+  },
+  "vtail_port": {
+   "volume_m3": 0.00612,
+   "watertight": true,
+   "triangles": 456
+  },
+  "solar_skin": {
+   "volume_m3": 0.08692,
+   "watertight": true,
+   "triangles": 1920
+  },
+  "battery_bay": {
+   "volume_m3": 0.007,
+   "watertight": true,
+   "triangles": 16
+  }
+ }
+}

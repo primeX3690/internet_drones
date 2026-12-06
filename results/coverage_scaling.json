@@ -1,0 +1,35 @@
+{
+ "open_sea_area_km2": 296000.0,
+ "rows": [
+  {
+   "case": "licence-exempt EIRP 36 dBm, omni user 5 dBi",
+   "access_radius_km": 29.709677419354836,
+   "drones": {
+    "0.25": 30,
+    "0.5": 65,
+    "0.8": 130,
+    "0.95": 170
+   }
+  },
+  {
+   "case": "licensed 30 dBm, omni user 5 dBi",
+   "access_radius_km": 43.68276267967425,
+   "drones": {
+    "0.25": 15,
+    "0.5": 35,
+    "0.8": 60,
+    "0.95": 80
+   }
+  },
+  {
+   "case": "licensed, ship panel 12 dBi",
+   "access_radius_km": 43.68276267967425,
+   "drones": {
+    "0.25": 15,
+    "0.5": 35,
+    "0.8": 60,
+    "0.95": 80
+   }
+  }
+ ]
+}

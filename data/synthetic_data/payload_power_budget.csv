@@ -1,0 +1,8 @@
+item,avg_power_W,mass_kg,basis
+UHF/ISM radio PA (1 W Tx, 35% eff),2.9,0.15,assumed from 30 dBm requirement
+SDR modem/baseband + mesh CPU,4.0,0.10,representative embedded SDR
+Flight computer + autopilot + IMU/GNSS,6.0,0.20,representative Linux SBC + autopilot
+AIS receiver + ADS-B receiver,1.0,0.10,representative
+EO/IR gimbal camera (25% duty),3.75,0.60,representative
+Heater/thermal/misc,3.0,0.10,assumed
+Antennas + cabling,0,0.40,assumed

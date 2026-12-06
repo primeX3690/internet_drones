@@ -1,0 +1,57 @@
+[
+ {
+  "alt_m": 100,
+  "horizon_air_air_km": 71.4,
+  "horizon_tower40_km": 58.3,
+  "spacing_km_256kbps": 71.4,
+  "budget_km_256kbps": 250.2,
+  "spacing_km_1000kbps": 71.4,
+  "budget_km_1000kbps": 177.1,
+  "spacing_km_2000kbps": 71.4,
+  "budget_km_2000kbps": 99.6
+ },
+ {
+  "alt_m": 500,
+  "horizon_air_air_km": 159.7,
+  "horizon_tower40_km": 102.4,
+  "spacing_km_256kbps": 159.7,
+  "budget_km_256kbps": 250.2,
+  "spacing_km_1000kbps": 159.7,
+  "budget_km_1000kbps": 177.1,
+  "spacing_km_2000kbps": 99.6,
+  "budget_km_2000kbps": 99.6
+ },
+ {
+  "alt_m": 1000,
+  "horizon_air_air_km": 225.8,
+  "horizon_tower40_km": 135.5,
+  "spacing_km_256kbps": 225.8,
+  "budget_km_256kbps": 250.2,
+  "spacing_km_1000kbps": 177.1,
+  "budget_km_1000kbps": 177.1,
+  "spacing_km_2000kbps": 99.6,
+  "budget_km_2000kbps": 99.6
+ },
+ {
+  "alt_m": 2000,
+  "horizon_air_air_km": 319.3,
+  "horizon_tower40_km": 182.2,
+  "spacing_km_256kbps": 250.2,
+  "budget_km_256kbps": 250.2,
+  "spacing_km_1000kbps": 177.1,
+  "budget_km_1000kbps": 177.1,
+  "spacing_km_2000kbps": 99.6,
+  "budget_km_2000kbps": 99.6
+ },
+ {
+  "alt_m": 3000,
+  "horizon_air_air_km": 391.1,
+  "horizon_tower40_km": 218.1,
+  "spacing_km_256kbps": 250.2,
+  "budget_km_256kbps": 250.2,
+  "spacing_km_1000kbps": 177.1,
+  "budget_km_1000kbps": 177.1,
+  "spacing_km_2000kbps": 99.6,
+  "budget_km_2000kbps": 99.6
+ }
+]

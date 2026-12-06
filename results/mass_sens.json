@@ -1,0 +1,62 @@
+[
+ {
+  "scenario": "baseline",
+  "best": {
+   "span": 12,
+   "batt_kg": 12,
+   "mass": 27.150710941511733,
+   "surv_min": 0.9855022831050229,
+   "surv_mean": 0.9897640791476409
+  }
+ },
+ {
+  "scenario": "structure +30%",
+  "best": {
+   "span": 13,
+   "batt_kg": 12,
+   "mass": 31.818560002344547,
+   "surv_min": 0.988013698630137,
+   "surv_mean": 0.9912861491628614
+  }
+ },
+ {
+  "scenario": "structure -30%",
+  "best": {
+   "span": 12,
+   "batt_kg": 12,
+   "mass": 24.905897659058212,
+   "surv_min": 0.989041095890411,
+   "surv_mean": 0.9918569254185693
+  }
+ },
+ {
+  "scenario": "pack 250 Wh/kg",
+  "best": {
+   "span": 14,
+   "batt_kg": 15,
+   "mass": 34.61569024456372,
+   "surv_min": 0.9855022831050229,
+   "surv_mean": 0.9882229832572299
+  }
+ },
+ {
+  "scenario": "pack 450 Wh/kg",
+  "best": {
+   "span": 11,
+   "batt_kg": 12,
+   "mass": 25.341084505854447,
+   "surv_min": 0.9908675799086758,
+   "surv_mean": 0.9935502283105023
+  }
+ },
+ {
+  "scenario": "cells 20%",
+  "best": {
+   "span": 14,
+   "batt_kg": 12,
+   "mass": 31.315690244563722,
+   "surv_min": 0.9878995433789954,
+   "surv_mean": 0.9910578386605784
+  }
+ }
+]

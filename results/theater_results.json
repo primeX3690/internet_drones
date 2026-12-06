@@ -1,0 +1,664 @@
+[
+ {
+  "n_drones": 38,
+  "n_gateways": 5,
+  "mass": 31.110710941511734,
+  "aloft": 0.9440308819995238,
+  "shore_link": 0.9111872146118721,
+  "single_piece": 0.7331050228310503,
+  "mean_pieces": 2.0549086757990866,
+  "max_pieces": 22,
+  "leader_changes_per_drone_day": 0.6107426099495314,
+  "off_station_mean_km": 127.47823188717288,
+  "return_energy_share": 0.6224656429106684,
+  "coast_clamp_dh": 11156.75,
+  "ditch_events": 0,
+  "open_sea_area_service": 0.21877020856472912,
+  "mean_users_out_of_terrestrial": 108.10296803652967,
+  "users_in_access": 0.09741051044264833,
+  "ge_9k6": 0.09741051044264833,
+  "ge_64k": 0.09741051044264833,
+  "ge_256k": 0.09690680498678961,
+  "ge_1M": 0.0,
+  "mean_hops": 4.550625501376754,
+  "median_user_kbps": 256.0,
+  "mean_network_Mbps": 2.694068543872124,
+  "gateway_share": {
+   "Agatti": 0.7687219895814789,
+   "Kavaratti": 0.0057317346915080536,
+   "Minicoy": 0.20686879320087,
+   "Androth": 0.0131624778432268,
+   "Kalpeni": 0.005515004682916257
+  },
+  "relay": {
+   "reports": 574033,
+   "delivered": 0.9599726844972327,
+   "within_5min": 0.9164622107372028,
+   "within_1h": 0.9383184286170553,
+   "p99_h": 17.75
+  },
+  "border": {
+   "AIS": {
+    "crossings": 452,
+    "observed": 0.7787610619469026,
+    "alert_delivered": 0.7699115044247787,
+    "alert_within_1h": 0.7411504424778761
+   },
+   "dark": {
+    "crossings": 1971,
+    "observed": 0.6966007102993405,
+    "alert_delivered": 0.6915271435819381,
+    "alert_within_1h": 0.6646372399797057
+   },
+   "line_cov_mean": 0.6769473542841795,
+   "line_cov_p10": 0.0,
+   "line_ge90_hours": 0.6184931506849315
+  },
+  "dag": {
+   "records": 4113,
+   "at_shore": 0.20860685630926332,
+   "median_delay_h": 50.0,
+   "forged_injected": 24,
+   "forged_accepted": 0,
+   "rejections": 185
+  },
+  "name": "F1 barrier + 5 island gateways + R2 patch",
+  "seed": 600,
+  "scenario": "stress"
+ },
+ {
+  "n_drones": 38,
+  "n_gateways": 5,
+  "mass": 31.110710941511734,
+  "aloft": 0.9304313866858965,
+  "shore_link": 0.8981735159817351,
+  "single_piece": 0.6490867579908676,
+  "mean_pieces": 1.959931506849315,
+  "max_pieces": 14,
+  "leader_changes_per_drone_day": 0.7057678442682047,
+  "off_station_mean_km": 156.92453336898285,
+  "return_energy_share": 0.6642721610428217,
+  "coast_clamp_dh": 18969.25,
+  "ditch_events": 0,
+  "open_sea_area_service": 0.20101567320745403,
+  "mean_users_out_of_terrestrial": 108.14771689497717,
+  "users_in_access": 0.0893870847205011,
+  "ge_9k6": 0.0893870847205011,
+  "ge_64k": 0.0893870847205011,
+  "ge_256k": 0.0892836408852259,
+  "ge_1M": 0.0,
+  "mean_hops": 4.363272439568744,
+  "median_user_kbps": 256.0,
+  "mean_network_Mbps": 2.4743669471887015,
+  "gateway_share": {
+   "Agatti": 0.7624904925862619,
+   "Kavaratti": 0.009311131648033499,
+   "Minicoy": 0.2040597678964285,
+   "Androth": 0.016638996344246072,
+   "Kalpeni": 0.007499611525030056
+  },
+  "relay": {
+   "reports": 583390,
+   "delivered": 0.9431872332401995,
+   "within_5min": 0.8990360675043526,
+   "within_1h": 0.9200866521519466,
+   "p99_h": 19.75
+  },
+  "border": {
+   "AIS": {
+    "crossings": 490,
+    "observed": 0.6653061224489796,
+    "alert_delivered": 0.6469387755102041,
+    "alert_within_1h": 0.6061224489795919
+   },
+   "dark": {
+    "crossings": 1882,
+    "observed": 0.6174282678002125,
+    "alert_delivered": 0.6137088204038257,
+    "alert_within_1h": 0.5887353878852285
+   },
+   "line_cov_mean": 0.5955748052645715,
+   "line_cov_p10": 0.0,
+   "line_ge90_hours": 0.5264840182648401
+  },
+  "dag": {
+   "records": 5597,
+   "at_shore": 0.9958906557084152,
+   "median_delay_h": 0.0,
+   "forged_injected": 18,
+   "forged_accepted": 0,
+   "rejections": 260
+  },
+  "name": "F1 barrier + 5 island gateways + R2 patch",
+  "seed": 601,
+  "scenario": "stress"
+ },
+ {
+  "n_drones": 38,
+  "n_gateways": 5,
+  "mass": 31.110710941511734,
+  "aloft": 0.9868150684931555,
+  "shore_link": 0.919634703196347,
+  "single_piece": 0.7278538812785388,
+  "mean_pieces": 2.572716894977169,
+  "max_pieces": 26,
+  "leader_changes_per_drone_day": 0.44909877433309303,
+  "off_station_mean_km": 147.78199156674904,
+  "return_energy_share": 0.631738657405936,
+  "coast_clamp_dh": 7652.25,
+  "ditch_events": 0,
+  "open_sea_area_service": 0.21950820683697397,
+  "mean_users_out_of_terrestrial": 108.02888127853882,
+  "users_in_access": 0.0934470212916595,
+  "ge_9k6": 0.0934470212916595,
+  "ge_64k": 0.0934470212916595,
+  "ge_256k": 0.09328006103559741,
+  "ge_1M": 0.0,
+  "mean_hops": 4.476546951329835,
+  "median_user_kbps": 256.0,
+  "mean_network_Mbps": 2.583852361906347,
+  "gateway_share": {
+   "Agatti": 0.8071485981750272,
+   "Kavaratti": 0.0019542023229792128,
+   "Minicoy": 0.18446724347154586,
+   "Androth": 0.0045112130238129005,
+   "Kalpeni": 0.001918743006634832
+  },
+  "relay": {
+   "reports": 480149,
+   "delivered": 0.9864791970825723,
+   "within_5min": 0.8895550999985221,
+   "within_1h": 0.9125400870249991,
+   "p99_h": 38.5
+  },
+  "border": {
+   "AIS": {
+    "crossings": 321,
+    "observed": 0.822429906542056,
+    "alert_delivered": 0.822429906542056,
+    "alert_within_1h": 0.7694704049844237
+   },
+   "dark": {
+    "crossings": 2053,
+    "observed": 0.7169995129079396,
+    "alert_delivered": 0.7145640526059425,
+    "alert_within_1h": 0.671699951290794
+   },
+   "line_cov_mean": 0.7036697555734623,
+   "line_cov_p10": 0.0,
+   "line_ge90_hours": 0.6476027397260274
+  },
+  "dag": {
+   "records": 6271,
+   "at_shore": 0.6204752033168554,
+   "median_delay_h": 0.0,
+   "forged_injected": 82,
+   "forged_accepted": 0,
+   "rejections": 339
+  },
+  "name": "F1 barrier + 5 island gateways + R2 patch",
+  "seed": 602,
+  "scenario": "base"
+ },
+ {
+  "n_drones": 38,
+  "n_gateways": 5,
+  "mass": 31.110710941511734,
+  "aloft": 0.9440308819995238,
+  "shore_link": 0.9111872146118721,
+  "single_piece": 0.733675799086758,
+  "mean_pieces": 2.053995433789954,
+  "max_pieces": 22,
+  "leader_changes_per_drone_day": 0.6147080028839221,
+  "off_station_mean_km": 127.47823188717288,
+  "return_energy_share": 0.6224656429106684,
+  "coast_clamp_dh": 11156.75,
+  "ditch_events": 0,
+  "open_sea_area_service": 0.21871220535604097,
+  "mean_users_out_of_terrestrial": 108.10296803652967,
+  "users_in_access": 0.09744007805850587,
+  "ge_9k6": 0.09744007805850587,
+  "ge_64k": 0.09564278940888,
+  "ge_256k": 0.027371164393832196,
+  "ge_1M": 0.0,
+  "mean_hops": 4.548583566335045,
+  "median_user_kbps": 168.4126256351051,
+  "mean_network_Mbps": 1.8439973089533783,
+  "gateway_share": {
+   "Agatti": 0.7687873802380722,
+   "Kavaratti": 0.005771799090293235,
+   "Minicoy": 0.206878931578438,
+   "Androth": 0.013014613374624989,
+   "Kalpeni": 0.005547275718571567
+  },
+  "relay": {
+   "reports": 574033,
+   "delivered": 0.9599883630383619,
+   "within_5min": 0.9162875522851206,
+   "within_1h": 0.9379075063740212,
+   "p99_h": 17.75
+  },
+  "border": {
+   "AIS": {
+    "crossings": 452,
+    "observed": 0.7787610619469026,
+    "alert_delivered": 0.7699115044247787,
+    "alert_within_1h": 0.7411504424778761
+   },
+   "dark": {
+    "crossings": 1971,
+    "observed": 0.6966007102993405,
+    "alert_delivered": 0.6915271435819381,
+    "alert_within_1h": 0.6646372399797057
+   },
+   "line_cov_mean": 0.6769473542841795,
+   "line_cov_p10": 0.0,
+   "line_ge90_hours": 0.6184931506849315
+  },
+  "dag": {
+   "records": 4113,
+   "at_shore": 0.20860685630926332,
+   "median_delay_h": 50.0,
+   "forged_injected": 24,
+   "forged_accepted": 0,
+   "rejections": 185
+  },
+  "name": "F2 barrier + 5 island gateways + R1 omni",
+  "seed": 600,
+  "scenario": "stress"
+ },
+ {
+  "n_drones": 38,
+  "n_gateways": 5,
+  "mass": 31.110710941511734,
+  "aloft": 0.9868150684931555,
+  "shore_link": 0.9197488584474885,
+  "single_piece": 0.7275114155251141,
+  "mean_pieces": 2.5719178082191783,
+  "max_pieces": 25,
+  "leader_changes_per_drone_day": 0.42537851478010097,
+  "off_station_mean_km": 147.78199156674904,
+  "return_energy_share": 0.631738657405936,
+  "coast_clamp_dh": 7652.25,
+  "ditch_events": 0,
+  "open_sea_area_service": 0.2196353202517586,
+  "mean_users_out_of_terrestrial": 108.02888127853882,
+  "users_in_access": 0.0934850628689901,
+  "ge_9k6": 0.0934850628689901,
+  "ge_64k": 0.09204687990379708,
+  "ge_256k": 0.02683938951722068,
+  "ge_1M": 0.0,
+  "mean_hops": 4.478771985350635,
+  "median_user_kbps": 170.0148528066176,
+  "mean_network_Mbps": 1.7890702634461173,
+  "gateway_share": {
+   "Agatti": 0.8069098568813119,
+   "Kavaratti": 0.0019449967517766798,
+   "Minicoy": 0.18473138177451423,
+   "Androth": 0.004504203004114416,
+   "Kalpeni": 0.0019095615882827727
+  },
+  "relay": {
+   "reports": 480149,
+   "delivered": 0.9865250161928901,
+   "within_5min": 0.8899676785333528,
+   "within_1h": 0.9126771505597673,
+   "p99_h": 38.5
+  },
+  "border": {
+   "AIS": {
+    "crossings": 321,
+    "observed": 0.822429906542056,
+    "alert_delivered": 0.822429906542056,
+    "alert_within_1h": 0.7694704049844237
+   },
+   "dark": {
+    "crossings": 2053,
+    "observed": 0.7169995129079396,
+    "alert_delivered": 0.7145640526059425,
+    "alert_within_1h": 0.6721870433511934
+   },
+   "line_cov_mean": 0.7036697555734623,
+   "line_cov_p10": 0.0,
+   "line_ge90_hours": 0.6476027397260274
+  },
+  "dag": {
+   "records": 6271,
+   "at_shore": 0.6204752033168554,
+   "median_delay_h": 0.0,
+   "forged_injected": 80,
+   "forged_accepted": 0,
+   "rejections": 339
+  },
+  "name": "F2 barrier + 5 island gateways + R1 omni",
+  "seed": 602,
+  "scenario": "base"
+ },
+ {
+  "n_drones": 33,
+  "n_gateways": 1,
+  "mass": 31.110710941511734,
+  "aloft": 0.9510273972602771,
+  "shore_link": 0.8494292237442922,
+  "single_piece": 0.7635844748858448,
+  "mean_pieces": 1.722945205479452,
+  "max_pieces": 17,
+  "leader_changes_per_drone_day": 0.49431299294312997,
+  "off_station_mean_km": 126.95036770032804,
+  "return_energy_share": 0.618176833142092,
+  "coast_clamp_dh": 9701.5,
+  "ditch_events": 0,
+  "open_sea_area_service": 0.17448907811921513,
+  "mean_users_out_of_terrestrial": 107.90285388127855,
+  "users_in_access": 0.0717043171548905,
+  "ge_9k6": 0.0717043171548905,
+  "ge_64k": 0.0717043171548905,
+  "ge_256k": 0.07159429090728278,
+  "ge_1M": 0.0,
+  "mean_hops": 4.319459403632501,
+  "median_user_kbps": 256.0,
+  "mean_network_Mbps": 1.9801413241552746,
+  "gateway_share": {
+   "Agatti": 1.0
+  },
+  "relay": {
+   "reports": 407008,
+   "delivered": 0.9358906950231937,
+   "within_5min": 0.8866466272002941,
+   "within_1h": 0.9131065985849861,
+   "p99_h": 15.0
+  },
+  "border": {
+   "AIS": {
+    "crossings": 415,
+    "observed": 0.7590361445783133,
+    "alert_delivered": 0.7421686746987952,
+    "alert_within_1h": 0.6819277108433734
+   },
+   "dark": {
+    "crossings": 1907,
+    "observed": 0.723649711588883,
+    "alert_delivered": 0.7147351861562664,
+    "alert_within_1h": 0.665443104352386
+   },
+   "line_cov_mean": 0.6919654848240666,
+   "line_cov_p10": 0.0,
+   "line_ge90_hours": 0.6323059360730594
+  },
+  "dag": {
+   "records": 3934,
+   "at_shore": 0.07981698017285206,
+   "median_delay_h": 0.0,
+   "forged_injected": 14,
+   "forged_accepted": 0,
+   "rejections": 165
+  },
+  "name": "F3 barrier + single gateway (Agatti) + R2",
+  "seed": 600,
+  "scenario": "stress"
+ },
+ {
+  "n_drones": 33,
+  "n_gateways": 1,
+  "mass": 31.110710941511734,
+  "aloft": 0.9810709838107136,
+  "shore_link": 0.8590182648401826,
+  "single_piece": 0.7463470319634703,
+  "mean_pieces": 2.029109589041096,
+  "max_pieces": 20,
+  "leader_changes_per_drone_day": 0.40772104607721044,
+  "off_station_mean_km": 142.00477099084318,
+  "return_energy_share": 0.6340816412237424,
+  "coast_clamp_dh": 6954.75,
+  "ditch_events": 0,
+  "open_sea_area_service": 0.17429902505244974,
+  "mean_users_out_of_terrestrial": 107.98550228310502,
+  "users_in_access": 0.07247611667810135,
+  "ge_9k6": 0.07247611667810135,
+  "ge_64k": 0.07247611667810135,
+  "ge_256k": 0.07238308880039494,
+  "ge_1M": 0.0,
+  "mean_hops": 4.308960165696699,
+  "median_user_kbps": 256.0,
+  "mean_network_Mbps": 2.003450669773429,
+  "gateway_share": {
+   "Agatti": 1.0
+  },
+  "relay": {
+   "reports": 352187,
+   "delivered": 0.9818761055916317,
+   "within_5min": 0.8720402308822338,
+   "within_1h": 0.8987229760210986,
+   "p99_h": 78.5
+  },
+  "border": {
+   "AIS": {
+    "crossings": 350,
+    "observed": 0.7885714285714286,
+    "alert_delivered": 0.78,
+    "alert_within_1h": 0.7142857142857143
+   },
+   "dark": {
+    "crossings": 2003,
+    "observed": 0.7059410883674488,
+    "alert_delivered": 0.7029455816275587,
+    "alert_within_1h": 0.6400399400898652
+   },
+   "line_cov_mean": 0.7011852001074402,
+   "line_cov_p10": 0.0,
+   "line_ge90_hours": 0.6529680365296804
+  },
+  "dag": {
+   "records": 5418,
+   "at_shore": 0.5662606127722407,
+   "median_delay_h": 0.0,
+   "forged_injected": 48,
+   "forged_accepted": 0,
+   "rejections": 295
+  },
+  "name": "F3 barrier + single gateway (Agatti) + R2",
+  "seed": 602,
+  "scenario": "base"
+ },
+ {
+  "n_drones": 38,
+  "n_gateways": 5,
+  "mass": 31.110710941511734,
+  "aloft": 0.944472482576302,
+  "shore_link": 0.9268264840182648,
+  "single_piece": 0.7834474885844749,
+  "mean_pieces": 1.5561643835616439,
+  "max_pieces": 17,
+  "leader_changes_per_drone_day": 0.5286950252343187,
+  "off_station_mean_km": 119.49090741209316,
+  "return_energy_share": 0.61790980744983,
+  "coast_clamp_dh": 14073.25,
+  "ditch_events": 0,
+  "open_sea_area_service": 0.24308959644576084,
+  "mean_users_out_of_terrestrial": 107.99851598173515,
+  "users_in_access": 0.09704492387959839,
+  "ge_9k6": 0.09704492387959839,
+  "ge_64k": 0.09704492387959839,
+  "ge_256k": 0.09631875966501316,
+  "ge_1M": 0.0,
+  "mean_hops": 4.8185729378832605,
+  "median_user_kbps": 256.0,
+  "mean_network_Mbps": 2.6815692206202124,
+  "gateway_share": {
+   "Agatti": 0.028619341655190797,
+   "Kavaratti": 0.9174625738527831,
+   "Minicoy": 0.02077873039847186,
+   "Androth": 0.016240208490663825,
+   "Kalpeni": 0.01689914560289044
+  },
+  "relay": {
+   "reports": 441115,
+   "delivered": 0.9598132006392891,
+   "within_5min": 0.9371427626668682,
+   "within_1h": 0.9472493315823783,
+   "p99_h": 17.0
+  },
+  "border": {
+   "AIS": {
+    "crossings": 460,
+    "observed": 0.7673913043478261,
+    "alert_delivered": 0.7565217391304347,
+    "alert_within_1h": 0.7391304347826086
+   },
+   "dark": {
+    "crossings": 1998,
+    "observed": 0.34684684684684686,
+    "alert_delivered": 0.3433433433433433,
+    "alert_within_1h": 0.3353353353353353
+   },
+   "line_cov_mean": 0.30024174053182917,
+   "line_cov_p10": 0.0,
+   "line_ge90_hours": 0.0
+  },
+  "dag": {
+   "records": 4059,
+   "at_shore": 0.9329884207932988,
+   "median_delay_h": 47.0,
+   "forged_injected": 13,
+   "forged_accepted": 0,
+   "rejections": 184
+  },
+  "name": "F4 area grid + 5 island gateways + R2",
+  "seed": 600,
+  "scenario": "stress"
+ },
+ {
+  "n_drones": 38,
+  "n_gateways": 5,
+  "mass": 31.110710941511734,
+  "aloft": 0.988467315549145,
+  "shore_link": 0.9368721461187215,
+  "single_piece": 0.7700913242009132,
+  "mean_pieces": 2.1682648401826485,
+  "max_pieces": 20,
+  "leader_changes_per_drone_day": 0.3511175198269647,
+  "off_station_mean_km": 142.89224788515781,
+  "return_energy_share": 0.6288354161518188,
+  "coast_clamp_dh": 9384.75,
+  "ditch_events": 0,
+  "open_sea_area_service": 0.24920399851906702,
+  "mean_users_out_of_terrestrial": 107.95114155251142,
+  "users_in_access": 0.09672479939766426,
+  "ge_9k6": 0.09672479939766426,
+  "ge_64k": 0.09672479939766426,
+  "ge_256k": 0.09658098327926129,
+  "ge_1M": 0.0,
+  "mean_hops": 4.846689552630428,
+  "median_user_kbps": 256.0,
+  "mean_network_Mbps": 2.6728636222055773,
+  "gateway_share": {
+   "Agatti": 0.045393706288563505,
+   "Kavaratti": 0.924759334299183,
+   "Minicoy": 0.014009722232436368,
+   "Androth": 0.007927811321032234,
+   "Kalpeni": 0.007909425858784942
+  },
+  "relay": {
+   "reports": 389366,
+   "delivered": 0.9899862853972868,
+   "within_5min": 0.9223513296858097,
+   "within_1h": 0.9306633252651978,
+   "p99_h": 71.5
+  },
+  "border": {
+   "AIS": {
+    "crossings": 334,
+    "observed": 0.811377245508982,
+    "alert_delivered": 0.811377245508982,
+    "alert_within_1h": 0.7514970059880239
+   },
+   "dark": {
+    "crossings": 2009,
+    "observed": 0.37630662020905925,
+    "alert_delivered": 0.375311100049776,
+    "alert_within_1h": 0.3544051767048283
+   },
+   "line_cov_mean": 0.31821112006446417,
+   "line_cov_p10": 0.0,
+   "line_ge90_hours": 0.0
+  },
+  "dag": {
+   "records": 6223,
+   "at_shore": 0.5892656275108469,
+   "median_delay_h": 0.0,
+   "forged_injected": 56,
+   "forged_accepted": 0,
+   "rejections": 338
+  },
+  "name": "F4 area grid + 5 island gateways + R2",
+  "seed": 602,
+  "scenario": "base"
+ },
+ {
+  "n_drones": 38,
+  "n_gateways": 5,
+  "mass": 31.110710941511734,
+  "aloft": 0.9579788512376844,
+  "shore_link": 0.6743150684931507,
+  "single_piece": 0.38801369863013696,
+  "mean_pieces": 3.410159817351598,
+  "max_pieces": 21,
+  "leader_changes_per_drone_day": 0.7817591925018025,
+  "off_station_mean_km": 236.75016919703685,
+  "return_energy_share": 0.8155441477807249,
+  "coast_clamp_dh": 16739.25,
+  "ditch_events": 0,
+  "open_sea_area_service": 0.11243304948784402,
+  "mean_users_out_of_terrestrial": 107.89303652968036,
+  "users_in_access": 0.0604680984782197,
+  "ge_9k6": 0.0604680984782197,
+  "ge_64k": 0.0604680984782197,
+  "ge_256k": 0.059840680193367565,
+  "ge_1M": 0.0,
+  "mean_hops": 4.767475634722052,
+  "median_user_kbps": 256.0,
+  "mean_network_Mbps": 1.6688360811554752,
+  "gateway_share": {
+   "Agatti": 0.7171806060458934,
+   "Kavaratti": 0.048047920472407496,
+   "Minicoy": 0.18428990186499003,
+   "Androth": 0.033913323177947846,
+   "Kalpeni": 0.016568248438761205
+  },
+  "relay": {
+   "reports": 599703,
+   "delivered": 0.9469754194993188,
+   "within_5min": 0.5974178734433989,
+   "within_1h": 0.6309164929283823,
+   "p99_h": 80.75
+  },
+  "border": {
+   "AIS": {
+    "crossings": 432,
+    "observed": 0.5162037037037037,
+    "alert_delivered": 0.5092592592592593,
+    "alert_within_1h": 0.2962962962962963
+   },
+   "dark": {
+    "crossings": 1960,
+    "observed": 0.40816326530612246,
+    "alert_delivered": 0.40153061224489794,
+    "alert_within_1h": 0.23316326530612244
+   },
+   "line_cov_mean": 0.35894104217029277,
+   "line_cov_p10": 0.0,
+   "line_ge90_hours": 0.15684931506849314
+  },
+  "dag": {
+   "records": 4348,
+   "at_shore": 0.02092916283348666,
+   "median_delay_h": 0.0,
+   "forged_injected": 20,
+   "forged_accepted": 0,
+   "rejections": 189
+  },
+  "name": "F5 barrier + R2, no anchors, slow return 3 m/s",
+  "seed": 600,
+  "scenario": "stress"
+ }
+]

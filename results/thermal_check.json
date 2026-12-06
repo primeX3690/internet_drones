@@ -1,0 +1,80 @@
+{
+ "mass_kg": 31.7,
+ "min_power_W": 115.7,
+ "still_air_sink_at_Pmin_mps": 0.37,
+ "cases": [
+  {
+   "updraft_mps": 0.5,
+   "net_climb_mps": 0.15,
+   "soaring_time_share": 0.05,
+   "avg_power_saved_W": 5.8,
+   "energy_saved_Wh_per_day": 58.0,
+   "share_of_pack": 0.012
+  },
+  {
+   "updraft_mps": 0.5,
+   "net_climb_mps": 0.15,
+   "soaring_time_share": 0.15,
+   "avg_power_saved_W": 17.4,
+   "energy_saved_Wh_per_day": 174.0,
+   "share_of_pack": 0.035
+  },
+  {
+   "updraft_mps": 0.5,
+   "net_climb_mps": 0.15,
+   "soaring_time_share": 0.3,
+   "avg_power_saved_W": 34.7,
+   "energy_saved_Wh_per_day": 347.0,
+   "share_of_pack": 0.071
+  },
+  {
+   "updraft_mps": 1.0,
+   "net_climb_mps": 0.65,
+   "soaring_time_share": 0.05,
+   "avg_power_saved_W": 5.8,
+   "energy_saved_Wh_per_day": 58.0,
+   "share_of_pack": 0.012
+  },
+  {
+   "updraft_mps": 1.0,
+   "net_climb_mps": 0.65,
+   "soaring_time_share": 0.15,
+   "avg_power_saved_W": 17.4,
+   "energy_saved_Wh_per_day": 174.0,
+   "share_of_pack": 0.035
+  },
+  {
+   "updraft_mps": 1.0,
+   "net_climb_mps": 0.65,
+   "soaring_time_share": 0.3,
+   "avg_power_saved_W": 34.7,
+   "energy_saved_Wh_per_day": 347.0,
+   "share_of_pack": 0.071
+  },
+  {
+   "updraft_mps": 1.5,
+   "net_climb_mps": 1.15,
+   "soaring_time_share": 0.05,
+   "avg_power_saved_W": 5.8,
+   "energy_saved_Wh_per_day": 58.0,
+   "share_of_pack": 0.012
+  },
+  {
+   "updraft_mps": 1.5,
+   "net_climb_mps": 1.15,
+   "soaring_time_share": 0.15,
+   "avg_power_saved_W": 17.4,
+   "energy_saved_Wh_per_day": 174.0,
+   "share_of_pack": 0.035
+  },
+  {
+   "updraft_mps": 1.5,
+   "net_climb_mps": 1.15,
+   "soaring_time_share": 0.3,
+   "avg_power_saved_W": 34.7,
+   "energy_saved_Wh_per_day": 347.0,
+   "share_of_pack": 0.071
+  }
+ ],
+ "notes": "Saved power equals min flight power while the motor is off. Station-keeping is lost while circling in a thermal; no lift at night; monsoon cells bring rain, hail and downdrafts (sink worse than the assumed polar)."
+}

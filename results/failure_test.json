@@ -1,0 +1,14 @@
+[
+ {
+  "killed": 2,
+  "mean_route_share_control": 0.7713815789473685,
+  "mean_route_share_killed": 0.6840277777777777,
+  "hourly_flip_hours_control": 18
+ },
+ {
+  "killed": 4,
+  "mean_route_share_control": 0.7713815789473685,
+  "mean_route_share_killed": 0.6838235294117648,
+  "hourly_flip_hours_control": 18
+ }
+]

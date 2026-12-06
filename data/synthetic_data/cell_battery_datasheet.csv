@@ -1,0 +1,9 @@
+item,spec,value,note
+Li-ion 21700 high-energy cell,cell Wh/kg,260,representative (not a specific datasheet)
+Li-ion pack from above,pack Wh/kg,200,pack 77% of cell
+Silicon-anode Li-ion cell,cell Wh/kg,400,representative of newest high-energy cells
+Silicon-anode pack,pack Wh/kg,300-350,assumed pack 75-87%
+Li-ion charge temperature limit,C,0-45,typical
+Flexible high-efficiency solar cell module,efficiency,0.22-0.24,representative
+Solar module areal mass,kg/m2,0.45,assumed
+Motor+ESC+prop,eta,0.70,assumed

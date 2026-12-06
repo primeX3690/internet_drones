@@ -1,0 +1,141 @@
+{
+ "note": "PLACEHOLDER unit costs, not quotes",
+ "unit": {
+  "silicon-anode cells, per kWh (pack incl. BMS)": [
+   1500.0,
+   4000.0
+  ],
+  "flexible solar module, per m2 (laminated)": [
+   600.0,
+   1500.0
+  ],
+  "carbon airframe, per kg structure": [
+   400.0,
+   1200.0
+  ],
+  "motor+prop+ESC set": [
+   1500.0,
+   4000.0
+  ],
+  "flight computer + IMU/GNSS + redundancy": [
+   2000.0,
+   6000.0
+  ],
+  "mesh radio + 8-sector antenna array": [
+   3000.0,
+   9000.0
+  ],
+  "AIS receiver": [
+   500.0,
+   2000.0
+  ],
+  "EO/IR gimbal": [
+   8000.0,
+   30000.0
+  ],
+  "maritime radar (lite)": [
+   10000.0,
+   25000.0
+  ],
+  "maritime radar (ELM-2025S/Osprey class)": [
+   150000.0,
+   500000.0
+  ],
+  "island dock + charger + capture system, each": [
+   30000.0,
+   120000.0
+  ],
+  "gateway radio + tower integration, each": [
+   15000.0,
+   50000.0
+  ],
+  "recovery boat + crew per year": [
+   60000.0,
+   150000.0
+  ],
+  "integration/test labour per drone": [
+   10000.0,
+   40000.0
+  ]
+ },
+ "rows": [
+  {
+   "config": "12 m EO/IR",
+   "mass_kg": 31.7,
+   "per_drone_usd": [
+    38911,
+    128363
+   ],
+   "fleet_38_usd": [
+    1985410,
+    6609461
+   ],
+   "fleet_38_inr_crore": [
+    16.9,
+    56.2
+   ]
+  },
+  {
+   "config": "15 m EO/IR",
+   "mass_kg": 52.4,
+   "per_drone_usd": [
+    49096,
+    155737
+   ],
+   "fleet_38_usd": [
+    2430477,
+    7805695
+   ],
+   "fleet_38_inr_crore": [
+    20.7,
+    66.3
+   ]
+  },
+  {
+   "config": "15 m maritime radar",
+   "mass_kg": 61.2,
+   "per_drone_usd": [
+    199096,
+    655737
+   ],
+   "fleet_38_usd": [
+    8985477,
+    29655695
+   ],
+   "fleet_38_inr_crore": [
+    76.4,
+    252.1
+   ]
+  },
+  {
+   "config": "12 m radar-lite",
+   "mass_kg": 33.3,
+   "per_drone_usd": [
+    48911,
+    153363
+   ],
+   "fleet_38_usd": [
+    2422410,
+    7701961
+   ],
+   "fleet_38_inr_crore": [
+    20.6,
+    65.5
+   ]
+  },
+  {
+   "config": "12 m battery OPEX per year USD",
+   "value": [
+    186200,
+    496533
+   ]
+  },
+  {
+   "config": "15 m battery OPEX per year USD",
+   "value": [
+    345800,
+    922133
+   ]
+  }
+ ]
+}

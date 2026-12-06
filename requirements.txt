@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+# optional, for the PX4 SITL adapter:
+# mavsdk

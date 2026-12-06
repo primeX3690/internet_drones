@@ -1,0 +1,57 @@
+[
+ {
+  "case": "omni user 5 dBi, demand 256 kbps (licensed)",
+  "users_in_access": 0.06978246823174672,
+  "ge_64k": 0.02769011789603798,
+  "ge_256k": 0.01479553137495435,
+  "ge_1M": 0.0,
+  "median_user_kbps": 43.75,
+  "mean_link_kbps": 2496.185215380108,
+  "fleet_connected": 0.5188913985450975,
+  "access_radius_km": 43.68276267967425
+ },
+ {
+  "case": "omni user, demand 1 Mbps",
+  "users_in_access": 0.06978246823174672,
+  "ge_64k": 0.02769011789603798,
+  "ge_256k": 0.01479553137495435,
+  "ge_1M": 0.006217868881626384,
+  "median_user_kbps": 43.75,
+  "mean_link_kbps": 2496.185215380108,
+  "fleet_connected": 0.5188913985450975,
+  "access_radius_km": 43.68276267967425
+ },
+ {
+  "case": "ship panel antenna 12 dBi, demand 1 Mbps",
+  "users_in_access": 0.06978246823174672,
+  "ge_64k": 0.02769011789603798,
+  "ge_256k": 0.01479553137495435,
+  "ge_1M": 0.0065456179943627155,
+  "median_user_kbps": 43.75,
+  "mean_link_kbps": 2496.185215380108,
+  "fleet_connected": 0.5188913985450975,
+  "access_radius_km": 43.68276267967425
+ },
+ {
+  "case": "ship panel 12 dBi + licence-exempt EIRP cap, 1 Mbps",
+  "users_in_access": 0.03159501446778226,
+  "ge_64k": 0.01775463764994522,
+  "ge_256k": 0.009251889239528415,
+  "ge_1M": 0.0032868553877272,
+  "median_user_kbps": 78.75,
+  "mean_link_kbps": 2231.621051053556,
+  "fleet_connected": 0.25419346945265414,
+  "access_radius_km": 43.68276267967425
+ },
+ {
+  "case": "omni user, licence-exempt EIRP cap, 256 kbps",
+  "users_in_access": 0.018906441674704323,
+  "ge_64k": 0.009345531843167368,
+  "ge_256k": 0.00471958722340316,
+  "ge_1M": 0.0,
+  "median_user_kbps": 58.333333333333336,
+  "mean_link_kbps": 2231.621051053556,
+  "fleet_connected": 0.25419346945265414,
+  "access_radius_km": 29.67334167709637
+ }
+]

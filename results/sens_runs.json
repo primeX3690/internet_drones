@@ -1,0 +1,54 @@
+[
+ {
+  "case": "C3 CD0=0.013 (assumed)",
+  "seed": 600,
+  "stress": true,
+  "aloft": 0.9100276375871227,
+  "available": 0.9753845229512192,
+  "docked_share": 0.06535688536409505,
+  "fleet_connected": 0.6742784879869763,
+  "single_piece": 0.710730593607306,
+  "dock_sessions_per_drone_year": 38.28947368421053,
+  "ditch_events": 0,
+  "line_cov": 0.6474952994896589
+ },
+ {
+  "case": "C3 CD0=0.0178 (build-up)",
+  "seed": 600,
+  "stress": true,
+  "aloft": 0.8783495553953442,
+  "available": 0.9411319394376392,
+  "docked_share": 0.06278238404229713,
+  "fleet_connected": 0.6039576974087807,
+  "single_piece": 0.5907534246575342,
+  "dock_sessions_per_drone_year": 43.921052631578945,
+  "ditch_events": 0,
+  "line_cov": 0.5257890142358314
+ },
+ {
+  "case": "C3 CD0=0.0178 (build-up)",
+  "seed": 602,
+  "stress": false,
+  "aloft": 0.9276405912040463,
+  "available": 0.973543018505171,
+  "docked_share": 0.04590242730112903,
+  "fleet_connected": 0.5726211354249606,
+  "single_piece": 0.5445205479452054,
+  "dock_sessions_per_drone_year": 48.44736842105263,
+  "ditch_events": 0,
+  "line_cov": 0.524583669084072
+ },
+ {
+  "case": "C3 on ERA5-like file (synthetic climatology, year 3)",
+  "seed": 600,
+  "stress": false,
+  "aloft": 0.8495944484498988,
+  "available": 0.8997356404710406,
+  "docked_share": 0.05014119202114893,
+  "fleet_connected": 0.6814439852362137,
+  "single_piece": 0.7947488584474885,
+  "dock_sessions_per_drone_year": 11.789473684210526,
+  "ditch_events": 0,
+  "line_cov": 0.6693291700241741
+ }
+]

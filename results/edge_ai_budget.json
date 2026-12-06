@@ -1,0 +1,54 @@
+[
+ {
+  "case": "none (EO/IR + AIS only)",
+  "avg_w": 0.0,
+  "latency_ms": null,
+  "fps": null,
+  "map": null,
+  "kg": 0.0,
+  "hotel_total_w": 20.8,
+  "flying": 0.74,
+  "available": 0.944,
+  "line_cov": 0.351,
+  "dark_seen": 0.184
+ },
+ {
+  "case": "YOLOv8s on Orin Nano, cued 15 % duty",
+  "avg_w": 4.8,
+  "latency_ms": 5.7,
+  "fps": 174.8,
+  "map": 44.9,
+  "kg": 0.25,
+  "hotel_total_w": 25.6,
+  "flying": 0.736,
+  "available": 0.937,
+  "line_cov": 0.346,
+  "dark_seen": 0.151
+ },
+ {
+  "case": "YOLOv8x on Orin NX, continuous",
+  "avg_w": 25.0,
+  "latency_ms": 20.6,
+  "fps": 48.5,
+  "map": 53.9,
+  "kg": 0.3,
+  "hotel_total_w": 45.8,
+  "flying": 0.715,
+  "available": 0.888,
+  "line_cov": 0.31,
+  "dark_seen": 0.125
+ },
+ {
+  "case": "YOLOv8x on AGX Orin, continuous",
+  "avg_w": 40.0,
+  "latency_ms": 7.5,
+  "fps": 133.3,
+  "map": 53.9,
+  "kg": 0.7,
+  "hotel_total_w": 60.8,
+  "flying": 0.687,
+  "available": 0.835,
+  "line_cov": 0.267,
+  "dark_seen": 0.169
+ }
+]

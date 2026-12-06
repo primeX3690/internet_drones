@@ -1,0 +1,62 @@
+hour 0 0 s
+hour 2000 11 s
+hour 4000 22 s
+hour 6000 33 s
+hour 8000 50 s
+C0 stress 600 aloft 0.944 avail 0.944 conn 0.791 piece 0.734 line 0.677 68 s
+hour 0 0 s
+hour 2000 12 s
+hour 4000 24 s
+hour 6000 34 s
+hour 8000 44 s
+C0 stress 601 aloft 0.930 avail 0.930 conn 0.751 piece 0.650 line 0.596 121 s
+hour 0 0 s
+hour 2000 11 s
+hour 4000 22 s
+hour 6000 33 s
+hour 8000 44 s
+C0 stress 603 aloft 0.941 avail 0.941 conn 0.823 piece 0.730 line 0.664 174 s
+hour 0 0 s
+hour 2000 11 s
+hour 4000 21 s
+hour 6000 32 s
+hour 8000 43 s
+C0 normal 602 aloft 0.987 avail 0.987 conn 0.766 piece 0.728 line 0.703 224 s
+hour 0 0 s
+hour 2000 11 s
+hour 4000 21 s
+hour 6000 31 s
+hour 8000 42 s
+C0 normal 604 aloft 0.976 avail 0.976 conn 0.796 piece 0.732 line 0.656 274 s
+hour 0 0 s
+hour 2000 11 s
+hour 4000 22 s
+hour 6000 32 s
+hour 8000 43 s
+C0 normal 605 aloft 0.979 avail 0.979 conn 0.763 piece 0.686 line 0.663 324 s
+hour 0 0 s
+hour 2000 17 s
+hour 4000 34 s
+hour 6000 47 s
+hour 8000 62 s
+C2 stress 600 aloft 0.943 avail 0.943 conn 0.646 piece 0.743 line 0.675 396 s
+hour 0 0 s
+hour 2000 17 s
+hour 4000 33 s
+hour 6000 46 s
+hour 8000 61 s
+C2 stress 601 aloft 0.929 avail 0.929 conn 0.624 piece 0.658 line 0.594 466 s
+hour 0 0 s
+hour 2000 17 s
+hour 4000 33 s
+hour 6000 47 s
+hour 8000 64 s
+C2 stress 603 aloft 0.940 avail 0.940 conn 0.683 piece 0.750 line 0.661 541 s
+hour 0 0 s
+hour 2000 17 s
+hour 4000 33 s
+hour 6000 49 s
+hour 8000 63 s
+C2 normal 602 aloft 0.986 avail 0.986 conn 0.632 piece 0.746 line 0.701 614 s
+hour 0 0 s
+hour 2000 18 s

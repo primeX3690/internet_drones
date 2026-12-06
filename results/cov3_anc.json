@@ -1,0 +1,340 @@
+[
+ {
+  "aloft": 0.951392694063927,
+  "shore_link": 0.8942922374429224,
+  "conn_frac": 0.8702815829528158,
+  "svc_area": 0.33647463216641305,
+  "off_mean": 61.05396343620206,
+  "off_p95": 352.60870847296695,
+  "ret_share": 0.5873247956560278,
+  "coast_clamp_h": 18142.25,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 31.110710941511734,
+  "cov_AIS/ELINT 50km": 0.824146372399797,
+  "cov_EO/radar 25km": 0.5124651192288179,
+  "name": "A0 no anchors, 1 buoy",
+  "scenario": "stress",
+  "seed": 600,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 0
+  }
+ },
+ {
+  "aloft": 0.9362442922374429,
+  "shore_link": 0.8840182648401826,
+  "conn_frac": 0.8373668188736683,
+  "svc_area": 0.31661707255200405,
+  "off_mean": 74.30533952585472,
+  "off_p95": 350.9184987945815,
+  "ret_share": 0.6265117420987413,
+  "coast_clamp_h": 31131.25,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 31.110710941511734,
+  "cov_AIS/ELINT 50km": 0.7835766108574328,
+  "cov_EO/radar 25km": 0.48139687975646883,
+  "name": "A0 no anchors, 1 buoy",
+  "scenario": "stress",
+  "seed": 601,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 0
+  }
+ },
+ {
+  "aloft": 0.9479299847792999,
+  "shore_link": 0.9365296803652968,
+  "conn_frac": 0.8800456621004566,
+  "svc_area": 0.3402047184170472,
+  "off_mean": 57.93179239615038,
+  "off_p95": 330.8373128260759,
+  "ret_share": 0.5714321833879151,
+  "coast_clamp_h": 17242.25,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 38.81071094151173,
+  "cov_AIS/ELINT 50km": 0.8322960426179605,
+  "cov_EO/radar 25km": 0.5147063673262304,
+  "name": "A1 3 anchors x1.5",
+  "scenario": "stress",
+  "seed": 600,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 3,
+   "anchor_batt_x": 1.5
+  }
+ },
+ {
+  "aloft": 0.9311187214611872,
+  "shore_link": 0.9212328767123288,
+  "conn_frac": 0.8456050228310502,
+  "svc_area": 0.3201746575342465,
+  "off_mean": 71.29741377317686,
+  "off_p95": 334.2260831458382,
+  "ret_share": 0.6069815110811739,
+  "coast_clamp_h": 29667.75,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 38.81071094151173,
+  "cov_AIS/ELINT 50km": 0.7909635971588026,
+  "cov_EO/radar 25km": 0.4832680111618468,
+  "name": "A1 3 anchors x1.5",
+  "scenario": "stress",
+  "seed": 601,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 3,
+   "anchor_batt_x": 1.5
+  }
+ },
+ {
+  "aloft": 0.9468112633181127,
+  "shore_link": 0.9410958904109589,
+  "conn_frac": 0.8809893455098935,
+  "svc_area": 0.3417374429223744,
+  "off_mean": 55.64236103065423,
+  "off_p95": 315.54231175886434,
+  "ret_share": 0.5581727066475203,
+  "coast_clamp_h": 15857.0,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 31.110710941511734,
+  "cov_AIS/ELINT 50km": 0.8393932014205987,
+  "cov_EO/radar 25km": 0.5176191019786911,
+  "name": "A2 5 anchors x1.0",
+  "scenario": "stress",
+  "seed": 600,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 5,
+   "anchor_batt_x": 1.0
+  }
+ },
+ {
+  "aloft": 0.9293797564687974,
+  "shore_link": 0.9247716894977169,
+  "conn_frac": 0.8462595129375952,
+  "svc_area": 0.3215960172501268,
+  "off_mean": 69.03599487886451,
+  "off_p95": 321.9593715041504,
+  "ret_share": 0.5941843074609899,
+  "coast_clamp_h": 27798.25,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 31.110710941511734,
+  "cov_AIS/ELINT 50km": 0.7975410958904109,
+  "cov_EO/radar 25km": 0.4859632166412988,
+  "name": "A2 5 anchors x1.0",
+  "scenario": "stress",
+  "seed": 601,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 5,
+   "anchor_batt_x": 1.0
+  }
+ },
+ {
+  "aloft": 0.9358561643835617,
+  "shore_link": 0.8921232876712328,
+  "conn_frac": 0.8400228310502283,
+  "svc_area": 0.32529705733130393,
+  "off_mean": 56.48361225608125,
+  "off_p95": 317.0180069263058,
+  "ret_share": 0.5790446466462963,
+  "coast_clamp_h": 17064.5,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 46.51071094151173,
+  "cov_AIS/ELINT 50km": 0.8280204211060375,
+  "cov_EO/radar 25km": 0.5100124302384575,
+  "name": "A4 5 anchors x2.0",
+  "scenario": "stress",
+  "seed": 600,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 5,
+   "anchor_batt_x": 2.0
+  }
+ },
+ {
+  "aloft": 0.9212024353120244,
+  "shore_link": 0.894406392694064,
+  "conn_frac": 0.8177549467275494,
+  "svc_area": 0.31065423642820905,
+  "off_mean": 69.72843572063822,
+  "off_p95": 323.30285088735536,
+  "ret_share": 0.6090353313555363,
+  "coast_clamp_h": 29616.0,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 46.51071094151173,
+  "cov_AIS/ELINT 50km": 0.7893973871131406,
+  "cov_EO/radar 25km": 0.4806651445966515,
+  "name": "A4 5 anchors x2.0",
+  "scenario": "stress",
+  "seed": 601,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 5,
+   "anchor_batt_x": 2.0
+  }
+ },
+ {
+  "aloft": 0.951392694063927,
+  "shore_link": 0.9023972602739726,
+  "conn_frac": 0.8779604261796041,
+  "svc_area": 0.3388214104515474,
+  "off_mean": 61.05396343620206,
+  "off_p95": 352.60870847296695,
+  "ret_share": 0.5873247956560278,
+  "coast_clamp_h": 18142.25,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 31.110710941511734,
+  "cov_AIS/ELINT 50km": 0.824146372399797,
+  "cov_EO/radar 25km": 0.5124651192288179,
+  "name": "G1 no anchors, 100 m tower + 2-buoy chain",
+  "scenario": "stress",
+  "seed": 600,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 0,
+   "tower_h": 100.0,
+   "buoys": [
+    [
+     35000.0,
+     150000.0
+    ],
+    [
+     57000.0,
+     150000.0
+    ]
+   ]
+  }
+ },
+ {
+  "aloft": 0.9362442922374429,
+  "shore_link": 0.894406392694064,
+  "conn_frac": 0.8449771689497717,
+  "svc_area": 0.31895408422120747,
+  "off_mean": 74.30533952585472,
+  "off_p95": 350.9184987945815,
+  "ret_share": 0.6265117420987413,
+  "coast_clamp_h": 31131.25,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 31.110710941511734,
+  "cov_AIS/ELINT 50km": 0.7835766108574328,
+  "cov_EO/radar 25km": 0.48139687975646883,
+  "name": "G1 no anchors, 100 m tower + 2-buoy chain",
+  "scenario": "stress",
+  "seed": 601,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 0,
+   "tower_h": 100.0,
+   "buoys": [
+    [
+     35000.0,
+     150000.0
+    ],
+    [
+     57000.0,
+     150000.0
+    ]
+   ]
+  }
+ },
+ {
+  "aloft": 0.9453538812785387,
+  "shore_link": 0.9439497716894977,
+  "conn_frac": 0.8823820395738204,
+  "svc_area": 0.34197488584474883,
+  "off_mean": 55.887896417153954,
+  "off_p95": 317.03167402718054,
+  "ret_share": 0.5605765597832195,
+  "coast_clamp_h": 16507.75,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 38.81071094151173,
+  "cov_AIS/ELINT 50km": 0.8375440131912735,
+  "cov_EO/radar 25km": 0.5165323439878234,
+  "name": "G2 5 anchors x1.5 + 100 m tower + 2-buoy chain",
+  "scenario": "stress",
+  "seed": 600,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 5,
+   "tower_h": 100.0,
+   "buoys": [
+    [
+     35000.0,
+     150000.0
+    ],
+    [
+     57000.0,
+     150000.0
+    ]
+   ]
+  }
+ },
+ {
+  "aloft": 0.9277397260273973,
+  "shore_link": 0.9294520547945205,
+  "conn_frac": 0.8457153729071538,
+  "svc_area": 0.32155441400304413,
+  "off_mean": 69.26268641626412,
+  "off_p95": 322.169618863582,
+  "ret_share": 0.5944121165309005,
+  "coast_clamp_h": 28750.75,
+  "ditch_events": 0,
+  "ditched_drone_hours": 0,
+  "mass": 31.110710941511734,
+  "anchor_mass": 38.81071094151173,
+  "cov_AIS/ELINT 50km": 0.7957497463216642,
+  "cov_EO/radar 25km": 0.4849153982749873,
+  "name": "G2 5 anchors x1.5 + 100 m tower + 2-buoy chain",
+  "scenario": "stress",
+  "seed": 601,
+  "span": 12,
+  "batt": 14,
+  "kw": {
+   "anchors_n": 5,
+   "tower_h": 100.0,
+   "buoys": [
+    [
+     35000.0,
+     150000.0
+    ],
+    [
+     57000.0,
+     150000.0
+    ]
+   ]
+  }
+ }
+]

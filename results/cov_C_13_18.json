@@ -1,0 +1,24 @@
+[
+ {
+  "aloft": 0.9991095890410959,
+  "any_service": 0.6399543378995434,
+  "conn_frac_mean": 0.5900456621004565,
+  "svc_area_mean": 0.2181045154743785,
+  "svc_area_ge50": 0.0,
+  "mean_offstation_km": 143.27955538347663,
+  "p95_offstation_km": 946.9768964066415,
+  "return_energy_share": 0.7197717369787988,
+  "coast_clamp_dh": 24841,
+  "cov_AIS/ELINT 50km": 0.7232453069507864,
+  "cov_ge80_AIS/ELINT 50km": 0.5294520547945205,
+  "cov_EO/radar 25km": 0.43337037037037035,
+  "cov_ge80_EO/radar 25km": 0.0,
+  "policy": "C",
+  "scenario": "base",
+  "year": 0,
+  "span": 13.0,
+  "AR": 18.0,
+  "batt_kg": 18.0,
+  "mass": 35.7415076941112
+ }
+]

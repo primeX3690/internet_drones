@@ -1,0 +1,165 @@
+{
+ "links": {
+  "900 MHz, 125 kHz (~LoRa/telemetry)": [
+   71.39999999999999,
+   188.49614991797714,
+   71.39999999999999
+  ],
+  "900 MHz, 1 MHz (~1-2 Mbps)": [
+   66.64345291727885,
+   66.64345291727885,
+   71.39999999999999
+  ],
+  "900 MHz, 5 MHz (~5-10 Mbps)": [
+   29.803858195668436,
+   29.803858195668436,
+   71.39999999999999
+  ],
+  "2400 MHz, 125 kHz (~LoRa/telemetry)": [
+   70.6860562192415,
+   70.6860562192415,
+   71.39999999999999
+  ],
+  "2400 MHz, 1 MHz (~1-2 Mbps)": [
+   24.991294843979592,
+   24.991294843979592,
+   71.39999999999999
+  ],
+  "2400 MHz, 5 MHz (~5-10 Mbps)": [
+   11.176446823375674,
+   11.176446823375674,
+   71.39999999999999
+  ]
+ },
+ "buoy": {
+  "solar_mean_W": 158.36025677882836,
+  "wind_mean_W": 150.5696094376759,
+  "total_mean_W": 308.92986621650425,
+  "total_p10_day_Wh": 3702.1823522428713,
+  "wind_capacity_factor": 0.10037973962511726
+ },
+ "mesh": [
+  {
+   "scenario": "base",
+   "drones_per_station": 1,
+   "fleet": 16,
+   "buoy_spares": false,
+   "station_up_mean": 0.8677511415525114,
+   "e2e_corridor_availability": 0.7995433789954338,
+   "mean_reach_fraction": 0.8298872716894977
+  },
+  {
+   "scenario": "base",
+   "drones_per_station": 1,
+   "fleet": 16,
+   "buoy_spares": true,
+   "station_up_mean": 0.8690139840182648,
+   "e2e_corridor_availability": 0.7996575342465754,
+   "mean_reach_fraction": 0.8303510273972603
+  },
+  {
+   "scenario": "base",
+   "drones_per_station": 2,
+   "fleet": 32,
+   "buoy_spares": false,
+   "station_up_mean": 0.8687000570776255,
+   "e2e_corridor_availability": 0.8665525114155251,
+   "mean_reach_fraction": 0.8672731164383561
+  },
+  {
+   "scenario": "base",
+   "drones_per_station": 2,
+   "fleet": 32,
+   "buoy_spares": true,
+   "station_up_mean": 0.8698130707762557,
+   "e2e_corridor_availability": 0.8667808219178083,
+   "mean_reach_fraction": 0.8676655251141553
+  },
+  {
+   "scenario": "base",
+   "drones_per_station": 3,
+   "fleet": 48,
+   "buoy_spares": false,
+   "station_up_mean": 0.869099600456621,
+   "e2e_corridor_availability": 0.8676940639269406,
+   "mean_reach_fraction": 0.8681364155251141
+  },
+  {
+   "scenario": "base",
+   "drones_per_station": 3,
+   "fleet": 48,
+   "buoy_spares": true,
+   "station_up_mean": 0.8701769406392694,
+   "e2e_corridor_availability": 0.8678082191780822,
+   "mean_reach_fraction": 0.8684218036529681
+  },
+  {
+   "scenario": "stress",
+   "drones_per_station": 1,
+   "fleet": 16,
+   "buoy_spares": false,
+   "station_up_mean": 0.8323416095890411,
+   "e2e_corridor_availability": 0.7632420091324201,
+   "mean_reach_fraction": 0.7934289383561643
+  },
+  {
+   "scenario": "stress",
+   "drones_per_station": 1,
+   "fleet": 16,
+   "buoy_spares": true,
+   "station_up_mean": 0.8351883561643836,
+   "e2e_corridor_availability": 0.7633561643835617,
+   "mean_reach_fraction": 0.7943421803652968
+  },
+  {
+   "scenario": "stress",
+   "drones_per_station": 2,
+   "fleet": 32,
+   "buoy_spares": false,
+   "station_up_mean": 0.8346889269406392,
+   "e2e_corridor_availability": 0.8297945205479452,
+   "mean_reach_fraction": 0.8311929223744292
+  },
+  {
+   "scenario": "stress",
+   "drones_per_station": 2,
+   "fleet": 32,
+   "buoy_spares": true,
+   "station_up_mean": 0.836964897260274,
+   "e2e_corridor_availability": 0.8299086757990868,
+   "mean_reach_fraction": 0.8317851027397261
+  },
+  {
+   "scenario": "stress",
+   "drones_per_station": 3,
+   "fleet": 48,
+   "buoy_spares": false,
+   "station_up_mean": 0.8352811073059361,
+   "e2e_corridor_availability": 0.83162100456621,
+   "mean_reach_fraction": 0.8327696917808219
+  },
+  {
+   "scenario": "stress",
+   "drones_per_station": 3,
+   "fleet": 48,
+   "buoy_spares": true,
+   "station_up_mean": 0.8373287671232876,
+   "e2e_corridor_availability": 0.8319634703196347,
+   "mean_reach_fraction": 0.8334118150684932
+  }
+ ],
+ "dock": {
+  "mass": 14.433925879490296,
+  "Phold_W": 90.60678688065096,
+  "sortie_h_nosolar": 17.382803807783418,
+  "turnaround_h_at_500W": 3.3157894736842106,
+  "drones_per_station": 1.1907511302750546,
+  "buoy_energy_per_cycle_Wh": 1575.0,
+  "buoy_cycles_per_day_mean": 4.472127587134156
+ },
+ "corridor": {
+  "L_km": 300.0,
+  "spacing_km": 19.993035875183676,
+  "stations": 16
+ }
+}

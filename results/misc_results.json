@@ -1,0 +1,596 @@
+{
+ "antenna_trade": [
+  {
+   "freq_mhz": 900,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 66.6,
+   "hops_300km": 6
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 29.8,
+   "hops_300km": 12
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 9.4,
+   "hops_300km": 38
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "sector 10 dBi",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "sector 10 dBi",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "sector 10 dBi",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "sector 10 dBi",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 29.7,
+   "hops_300km": 12
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 900,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 70.7,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 25.0,
+   "hops_300km": 15
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 11.2,
+   "hops_300km": 32
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 3.5,
+   "hops_300km": 101
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "sector 10 dBi",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "sector 10 dBi",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "sector 10 dBi",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 35.3,
+   "hops_300km": 10
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "sector 10 dBi",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 11.1,
+   "hops_300km": 32
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 28.0,
+   "hops_300km": 13
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 2400,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 29.2,
+   "hops_300km": 13
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 10.3,
+   "hops_300km": 35
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 4.6,
+   "hops_300km": 77
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "omni 5 dBi (baseline)",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 1.5,
+   "hops_300km": 242
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "sector 10 dBi",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "sector 10 dBi",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 32.7,
+   "hops_300km": 11
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "sector 10 dBi",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 14.6,
+   "hops_300km": 25
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "sector 10 dBi",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 4.6,
+   "hops_300km": 77
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 36.7,
+   "hops_300km": 10
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "patch 14 dBi (wing-tip pair)",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 11.6,
+   "hops_300km": 31
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "0.13 Mbps",
+   "rate_mbps": 0.125,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "1.5 Mbps",
+   "rate_mbps": 1.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "7.5 Mbps",
+   "rate_mbps": 7.5,
+   "range_km": 71.4,
+   "hops_300km": 5
+  },
+  {
+   "freq_mhz": 5800,
+   "antenna": "steerable 20 dBi (+0.6 kg)",
+   "rate": "40 Mbps",
+   "rate_mbps": 40.0,
+   "range_km": 46.1,
+   "hops_300km": 8
+  }
+ ],
+ "gust": [
+  {
+   "W100": 6,
+   "V_air": 8.0,
+   "sigma_w": 0.36,
+   "dn_rms": 0.05625339216898466,
+   "n_peak_4sigma": 1.2250135686759387,
+   "CL_trim": 0.9181456452048155,
+   "CL_peak": 1.1247408733966233,
+   "dn_squall10": 1.5625942269162407
+  },
+  {
+   "W100": 9,
+   "V_air": 10.5,
+   "sigma_w": 0.54,
+   "dn_rms": 0.11074886583268855,
+   "n_peak_4sigma": 1.4429954633307542,
+   "CL_trim": 0.5329825060599382,
+   "CL_peak": 0.7690913382791471,
+   "dn_squall10": 2.0509049228275655
+  },
+  {
+   "W100": 12,
+   "V_air": 13.5,
+   "sigma_w": 0.72,
+   "dn_rms": 0.18985519857032318,
+   "n_peak_4sigma": 1.7594207942812927,
+   "CL_trim": 0.32242151601156754,
+   "CL_peak": 0.5672751197944507,
+   "dn_squall10": 2.6368777579211553
+  },
+  {
+   "W100": 15,
+   "V_air": 14.3,
+   "sigma_w": 0.8999999999999999,
+   "dn_rms": 0.25138234625515016,
+   "n_peak_4sigma": 2.0055293850206004,
+   "CL_trim": 0.2873554760286967,
+   "CL_peak": 0.576299851122134,
+   "dn_squall10": 2.7931371806127796
+  },
+  {
+   "W100": 18,
+   "V_air": 14.3,
+   "sigma_w": 1.08,
+   "dn_rms": 0.30165881550618023,
+   "n_peak_4sigma": 2.206635262024721,
+   "CL_trim": 0.2873554760286967,
+   "CL_peak": 0.6340887261408216,
+   "dn_squall10": 2.7931371806127796
+  },
+  {
+   "W100": 22,
+   "V_air": 14.3,
+   "sigma_w": 1.3199999999999998,
+   "dn_rms": 0.36869410784088685,
+   "n_peak_4sigma": 2.4747764313635474,
+   "CL_trim": 0.2873554760286967,
+   "CL_peak": 0.7111405594990714,
+   "dn_squall10": 2.7931371806127796
+  }
+ ],
+ "gust_params": {
+  "WS": 35.99130929202877,
+  "a": 5.654866776461628,
+  "Kg": 0.20296698633286597,
+  "mu": 1.588881200545228
+ },
+ "vfloor": {
+  "W": [
+   0.0,
+   0.5,
+   1.0,
+   1.5,
+   2.0,
+   2.5,
+   3.0,
+   3.5,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   7.0,
+   7.5,
+   8.0,
+   8.5,
+   9.0,
+   9.5,
+   10.0,
+   10.5,
+   11.0,
+   11.5,
+   12.0,
+   12.5,
+   13.0,
+   13.5,
+   14.0,
+   14.5,
+   15.0,
+   15.5,
+   16.0,
+   16.5,
+   17.0,
+   17.5,
+   18.0,
+   18.5,
+   19.0,
+   19.5,
+   20.0,
+   20.5,
+   21.0,
+   21.5,
+   22.0,
+   22.5,
+   23.0,
+   23.5,
+   24.0,
+   24.5,
+   25.0,
+   25.5,
+   26.0
+  ],
+  "V": [
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.080402010050252,
+   8.120603015075377,
+   8.160804020100503,
+   8.241206030150753,
+   8.28140703517588,
+   8.321608040201005,
+   8.361809045226131,
+   8.442211055276381,
+   8.482412060301508,
+   8.522613065326633,
+   8.603015075376884,
+   8.64321608040201,
+   8.72361809045226,
+   8.763819095477388,
+   8.804020100502512,
+   8.884422110552764,
+   8.924623115577889,
+   8.964824120603016,
+   9.045226130653266,
+   9.085427135678392,
+   9.165829145728644,
+   9.206030150753769,
+   9.28643216080402,
+   9.326633165829145,
+   9.366834170854272,
+   9.447236180904522,
+   9.487437185929648,
+   9.5678391959799,
+   9.608040201005025,
+   9.688442211055277,
+   9.728643216080402,
+   9.809045226130653,
+   9.849246231155778,
+   9.92964824120603,
+   9.969849246231156,
+   10.050251256281406,
+   10.090452261306533,
+   10.170854271356784
+  ]
+ },
+ "thermal": {
+  "Tmax": 54.762235257827854,
+  "Tmean": 34.23958140098016,
+  "hours_over_45C_per_yr": 1115.2916666666665,
+  "heat_peak_W": 59.53865229795193
+ },
+ "effects": {
+  "baseline": {
+   "aloft": 0.9920804794520549,
+   "aloft_min": 0.9863013698630136,
+   "hold": 0.8116010273972604
+  },
+  "thermal_charge_inhibit": {
+   "aloft": 0.9312262176560123,
+   "aloft_min": 0.9164383561643835,
+   "hold": 0.6620481354642314
+  },
+  "gust_airspeed_floor": {
+   "aloft": 0.9889269406392694,
+   "aloft_min": 0.9811643835616438,
+   "hold": 0.8104689878234398
+  },
+  "both": {
+   "aloft": 0.9223601598173516,
+   "aloft_min": 0.9061643835616439,
+   "hold": 0.6624001141552512
+  }
+ }
+}

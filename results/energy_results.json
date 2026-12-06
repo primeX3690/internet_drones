@@ -1,0 +1,182 @@
+[
+ {
+  "fleet": "A30 (30kg, 6m)",
+  "region": "Trade winds 12N",
+  "soaring": false,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.94292237442923,
+  "outage_pct_p90": 99.94292237442923,
+  "solar_wh_day": 1068.1925986721171,
+  "load_wh_day": 7313.716444038558
+ },
+ {
+  "fleet": "A30 (30kg, 6m)",
+  "region": "Trade winds 12N",
+  "soaring": true,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.59931506849315,
+  "outage_pct_p90": 99.75114155251143,
+  "solar_wh_day": 1068.1925986721171,
+  "load_wh_day": 7051.777229965362
+ },
+ {
+  "fleet": "A30 (30kg, 6m)",
+  "region": "North Atlantic 45N",
+  "soaring": false,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.94406392694064,
+  "outage_pct_p90": 99.94292237442923,
+  "solar_wh_day": 735.2336592374569,
+  "load_wh_day": 7363.961439851201
+ },
+ {
+  "fleet": "A30 (30kg, 6m)",
+  "region": "North Atlantic 45N",
+  "soaring": true,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 98.84817351598174,
+  "outage_pct_p90": 99.23173515981736,
+  "solar_wh_day": 735.2336592374569,
+  "load_wh_day": 6441.366796210533
+ },
+ {
+  "fleet": "A30 (30kg, 6m)",
+  "region": "Southern Ocean 50S",
+  "soaring": false,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.94520547945207,
+  "outage_pct_p90": 99.94520547945207,
+  "solar_wh_day": 680.0680920775588,
+  "load_wh_day": 7482.352971217583
+ },
+ {
+  "fleet": "A30 (30kg, 6m)",
+  "region": "Southern Ocean 50S",
+  "soaring": true,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 96.9417808219178,
+  "outage_pct_p90": 97.55707762557077,
+  "solar_wh_day": 680.0680920775588,
+  "load_wh_day": 6254.142124902777
+ },
+ {
+  "fleet": "A30+ (12kg battery)",
+  "region": "Trade winds 12N",
+  "soaring": false,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.92009132420091,
+  "outage_pct_p90": 99.92009132420091,
+  "solar_wh_day": 1068.1925986721171,
+  "load_wh_day": 7313.716444038558
+ },
+ {
+  "fleet": "A30+ (12kg battery)",
+  "region": "Trade winds 12N",
+  "soaring": true,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.5662100456621,
+  "outage_pct_p90": 99.7271689497717,
+  "solar_wh_day": 1068.1925986721171,
+  "load_wh_day": 7051.777229965362
+ },
+ {
+  "fleet": "A30+ (12kg battery)",
+  "region": "North Atlantic 45N",
+  "soaring": false,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.92123287671232,
+  "outage_pct_p90": 99.92009132420091,
+  "solar_wh_day": 735.2336592374569,
+  "load_wh_day": 7363.961439851201
+ },
+ {
+  "fleet": "A30+ (12kg battery)",
+  "region": "North Atlantic 45N",
+  "soaring": true,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 98.80764840182647,
+  "outage_pct_p90": 99.20890410958906,
+  "solar_wh_day": 735.2336592374569,
+  "load_wh_day": 6441.366796210533
+ },
+ {
+  "fleet": "A30+ (12kg battery)",
+  "region": "Southern Ocean 50S",
+  "soaring": false,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.91267123287672,
+  "outage_pct_p90": 99.92123287671232,
+  "solar_wh_day": 680.0680920775588,
+  "load_wh_day": 7482.352971217583
+ },
+ {
+  "fleet": "A30+ (12kg battery)",
+  "region": "Southern Ocean 50S",
+  "soaring": true,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 96.90068493150685,
+  "outage_pct_p90": 97.52054794520546,
+  "solar_wh_day": 680.0680920775588,
+  "load_wh_day": 6254.142124902777
+ },
+ {
+  "fleet": "A50 (50kg, 8m)",
+  "region": "Trade winds 12N",
+  "soaring": false,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.94292237442923,
+  "outage_pct_p90": 99.94292237442923,
+  "solar_wh_day": 1726.3718766418049,
+  "load_wh_day": 10850.545515392772
+ },
+ {
+  "fleet": "A50 (50kg, 8m)",
+  "region": "Trade winds 12N",
+  "soaring": true,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.22488584474885,
+  "outage_pct_p90": 99.48059360730593,
+  "solar_wh_day": 1726.3718766418049,
+  "load_wh_day": 10266.442154478482
+ },
+ {
+  "fleet": "A50 (50kg, 8m)",
+  "region": "North Atlantic 45N",
+  "soaring": false,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.94406392694064,
+  "outage_pct_p90": 99.94292237442923,
+  "solar_wh_day": 1188.2564189696272,
+  "load_wh_day": 10931.045284920376
+ },
+ {
+  "fleet": "A50 (50kg, 8m)",
+  "region": "North Atlantic 45N",
+  "soaring": true,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 98.30079908675799,
+  "outage_pct_p90": 98.82990867579909,
+  "solar_wh_day": 1188.2564189696272,
+  "load_wh_day": 9375.138795301205
+ },
+ {
+  "fleet": "A50 (50kg, 8m)",
+  "region": "Southern Ocean 50S",
+  "soaring": false,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 99.94520547945207,
+  "outage_pct_p90": 99.94520547945207,
+  "solar_wh_day": 1099.099946792014,
+  "load_wh_day": 11120.725686617525
+ },
+ {
+  "fleet": "A50 (50kg, 8m)",
+  "region": "Southern Ocean 50S",
+  "soaring": true,
+  "p_full_year": 0.0,
+  "outage_pct_mean": 95.91324200913242,
+  "outage_pct_p90": 96.67237442922375,
+  "solar_wh_day": 1099.099946792014,
+  "load_wh_day": 9122.774684857799
+ }
+]
