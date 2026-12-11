@@ -221,6 +221,13 @@ def test_safety_edge_cases():
 
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["verify"]:
+        from pathlib import Path
+
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        from swarmos_flight.verify_sitl_suite import main
+
+        raise SystemExit(main(sys.argv[2:]))
     args = sys.argv[1:]; sitl = args[args.index("--sitl") + 1] if "--sitl" in args else None; which = [a for a in args if a in ("all", "gps", "leader", "deck", "mule", "fence", "handover", "deconflict", "ekf", "watchdog", "safety")] or ["all"]
     if "all" in which or "gps" in which: test_gps_dropout(sitl)
     if not sitl:

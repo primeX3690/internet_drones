@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "backend_requested": "px4",
+  "passed": false,
+  "vehicles": 2,
+  "seed": 42,
+  "mock_pipeline": {
+    "passed": true,
+    "checks": {
+      "seeded_replay": true,
+      "loop_work_under_20_ms": true,
+      "inspection_altitude": true,
+      "pipeline_leak_detected": true,
+      "leak_free_control": true,
+      "gps_loss_hold": true,
+      "battery_return_after_recovery": true,
+      "synthetic_sensor_faults": true,
+      "ledger_tamper_rejected": true
+    },
+    "physics_step_s": 0.02,
+    "ticks_per_run": 325,
+    "max_tick_work_ms": 8.156000010785647,
+    "sensor_faults": {
+      "gps_loss_rejected": true,
+      "gps_drift_first_rejected_m": 19.5,
+      "gps_drift_rejected": true,
+      "compass_bias_wrapped": true,
+      "original_gps_unchanged": true
+    },
+    "ledger": {
+      "passed": true,
+      "records": 6,
+      "orphans_observed": 1,
+      "tampered_rejected": 1
+    },
+    "with_leak": {
+      "trace_sha256": "fc110f5c072ffd6616241f5512cfbf24aaead81108bf952f0824575ff32dd9b3",
+      "transitions": [
+        {
+          "vehicle": "uav0",
+          "tick": 5,
+          "time_s": 0.1,
+          "from": "hold",
+          "to": "survey",
+          "navigation_valid": true,
+          "return_margin_wh": 0.7770968646994967,
+          "ledger_id": "67acbcdb4504d3ef"
+        },
+        {
+          "vehicle": "uav1",
+          "tick": 5,
+          "time_s": 0.1,
+          "from": "hold",
+          "to": "survey",
+          "navigation_valid": true,
+          "return_margin_wh": 0.7718863513873919,
+          "ledger_id": "cdb2863df37ccb2c"
+        },
+        {
+          "vehicle": "uav1",
+          "tick": 37,
+          "time_s": 0.74,
+          "from": "survey",
+          "to": "inspect",
+          "navigation_valid": true,
+          "return_margin_wh": 0.743214292300162,
+          "ledger_id": "31c56ce9b4f5b6d9"
+        },
+        {
+          "vehicle": "uav0",
+          "tick": 50,
+          "time_s": 1.0,
+          "from": "survey",
+          "to": "inspect",
+          "navigation_valid": true,
+          "return_margin_wh": 0.7332445737376724,
+          "ledger_id": "cc48f86a62e030e9"
+        },
+        {
+          "vehicle": "uav0",
+          "tick": 190,
+          "time_s": 3.8000000000000003,
+          "from": "inspect",
+          "to": "hold",
+          "navigation_valid": false,
+          "return_margin_wh": 0.5980951494370041,
+          "ledger_id": "24b375b6d2abee9c"
+        },
+        {
+          "vehicle": "uav0",
+          "tick": 215,
+          "time_s": 4.3,
+          "from": "hold",
+          "to": "return",
+          "navigation_valid": true,
+          "return_margin_wh": -0.2672126967012544,
+          "ledger_id": "62f63768d9f3c641"
+        }
+      ],
+      "min_agl_m": 39.18063692424113,
+      "max_agl_m": 41.30629563413276,
+      "max_tick_work_ms": 8.156000010785647
+    },
+    "without_leak": {
+      "trace_sha256": "4bdc3d97cf97f62c6f55dc4ce739907ce5c9ff016389d27695fc34069b2e4e37",
+      "transitions": [
+        {
+          "vehicle": "uav0",
+          "tick": 5,
+          "time_s": 0.1,
+          "from": "hold",
+          "to": "survey",
+          "navigation_valid": true,
+          "return_margin_wh": 0.7770968646994967,
+          "ledger_id": "67acbcdb4504d3ef"
+        },
+        {
+          "vehicle": "uav1",
+          "tick": 5,
+          "time_s": 0.1,
+          "from": "hold",
+          "to": "survey",
+          "navigation_valid": true,
+          "return_margin_wh": 0.7718863513873919,
+          "ledger_id": "cdb2863df37ccb2c"
+        },
+        {
+          "vehicle": "uav0",
+          "tick": 190,
+          "time_s": 3.8000000000000003,
+          "from": "survey",
+          "to": "hold",
+          "navigation_valid": false,
+          "return_margin_wh": 0.5728403159119966,
+          "ledger_id": "a4beaab9f925be25"
+        },
+        {
+          "vehicle": "uav0",
+          "tick": 215,
+          "time_s": 4.3,
+          "from": "hold",
+          "to": "return",
+          "navigation_valid": true,
+          "return_margin_wh": -0.2957555653292085,
+          "ledger_id": "aa1ff26c055bb0f3"
+        }
+      ],
+      "min_agl_m": 39.18063692424113,
+      "max_agl_m": 41.30629563413276,
+      "max_tick_work_ms": 5.310099993948825
+    },
+    "replay_sha256": "fc110f5c072ffd6616241f5512cfbf24aaead81108bf952f0824575ff32dd9b3"
+  },
+  "px4_offboard": {
+    "status": "unavailable",
+    "passed": false,
+    "error": "No module named 'mavsdk_grpc'"
+  }
+}

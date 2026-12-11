@@ -30,6 +30,20 @@ def _wrap_angle(angle):
     return (angle + np.pi) % (2.0 * np.pi) - np.pi
 
 
+def synthetic_nav_sample(gps, heading_rad, *, gps_loss=False,
+                         position_offset_ned_m=(0.0, 0.0, 0.0), compass_bias_rad=0.0):
+    """Copy and perturb an in-memory navigation sample for offline scenarios."""
+    offset = _finite_vector("position offset", position_offset_ned_m, 3)
+    if not math.isfinite(heading_rad) or not math.isfinite(compass_bias_rad):
+        raise ValueError("heading and compass bias must be finite")
+    sample = dict(gps)
+    if gps_loss:
+        sample.update(fix=0, sats=0, hdop=99.0, pos=None)
+    elif sample.get("pos") is not None:
+        sample["pos"] = _finite_vector("gps position", sample["pos"], 3) + offset
+    return sample, float(_wrap_angle(heading_rad + compass_bias_rad))
+
+
 class GpsMonitor:
     """GPS quality/innovation monitor with a configurable consecutive-fault latch."""
 

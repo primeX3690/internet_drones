@@ -5,6 +5,8 @@ monitors connection health and offboard-setpoint freshness, applies an explicit
 watchdog action, and can write timestamped JSON-lines telemetry.
 """
 
+import asyncio
+from contextlib import aclosing
 import json
 import math
 import time
@@ -383,3 +385,160 @@ class Px4MavsdkVehicle:
     def close(self):
         if not self.loop.is_closed():
             self.loop.close()
+
+
+SITL_SETPOINT_HZ = 50
+MAX_DEFAULT_SITL_INSTANCES = 10
+
+
+def sitl_udp_ports(vehicle_count):
+    """Use the distinct UDP ports allocated by default PX4 SITL startup."""
+    if not 1 <= vehicle_count <= MAX_DEFAULT_SITL_INSTANCES:
+        raise ValueError("default PX4 SITL ports support 1 to 10 vehicles")
+    return list(range(14540, 14540 + vehicle_count))
+
+
+async def _sitl_sample(stream, matches):
+    async with aclosing(stream):
+        async for sample in stream:
+            if matches(sample):
+                return sample
+    raise RuntimeError("PX4 telemetry stream ended")
+
+
+async def _sitl_batch(calls, timeout_s):
+    results = await asyncio.wait_for(asyncio.gather(*calls, return_exceptions=True), timeout_s)
+    for index, result in enumerate(results):
+        if isinstance(result, BaseException):
+            raise RuntimeError(f"instance {index}: {result}") from result
+    return results
+
+
+async def _connect_sitl_x500(system, port):
+    try:
+        await system.connect(system_address=f"udpin://127.0.0.1:{port}")
+    except SystemExit as error:
+        raise RuntimeError(f"MAVSDK server startup exited with code {error.code}") from error
+    await _sitl_sample(system.core.connection_state(), lambda state: state.is_connected)
+    model = await system.param.get_param_int("SYS_AUTOSTART")
+    simulator = await system.param.get_param_int("SIM_GZ_EN")
+    if model != 4001 or simulator != 1:
+        raise RuntimeError("expected the Gazebo x500 PX4 SITL airframe")
+    if await _sitl_sample(system.telemetry.armed(), lambda _: True):
+        raise RuntimeError("expected a disarmed simulator instance")
+    await _sitl_sample(
+        system.telemetry.health(), lambda health: health.is_armable and health.is_local_position_ok
+    )
+    return await system.param.get_param_int("MAV_SYS_ID")
+
+
+async def _takeoff_sitl_x500(system):
+    await system.action.arm()
+    await system.action.takeoff()
+    await _sitl_sample(system.telemetry.in_air(), bool)
+    await _sitl_sample(
+        system.telemetry.position_velocity_ned(),
+        lambda sample: sample.position.down_m < -1.0 and abs(sample.velocity.down_m_s) < 0.4,
+    )
+    heading = await _sitl_sample(system.telemetry.attitude_euler(), lambda _: True)
+    return heading.yaw_deg
+
+
+async def _land_sitl_x500(system):
+    if await _sitl_sample(system.telemetry.armed(), lambda _: True):
+        await system.action.land()
+        await _sitl_sample(system.telemetry.armed(), lambda armed: not armed)
+
+
+async def _stream_sitl_setpoints(operations, setpoints):
+    """Issue one setpoint per vehicle per tick from a shared wall-clock schedule."""
+    period_s = 1.0 / SITL_SETPOINT_HZ
+    frames = 2 * SITL_SETPOINT_HZ
+    clock = asyncio.get_running_loop().time
+    due = clock()
+    misses = 0
+    longest_work_s = 0.0
+    longest_cycle_s = 0.0
+    for _ in range(frames):
+        await asyncio.sleep(max(0.0, due - clock()))
+        started = clock()
+        await _sitl_batch((send(target) for send, target in zip(operations, setpoints)), 1.0)
+        finished = clock()
+        longest_work_s = max(longest_work_s, finished - started)
+        longest_cycle_s = max(longest_cycle_s, finished - due)
+        due += period_s
+        if finished >= due:
+            misses += 1
+            due = finished + period_s
+    return {
+        "frames_per_vehicle": frames,
+        "max_rpc_batch_ms": 1000 * longest_work_s,
+        "max_cycle_completion_ms": 1000 * longest_cycle_s,
+        "deadline_misses": misses,
+    }
+
+
+async def run_px4_sitl_bench(vehicle_count):
+    """Run a short neutral-setpoint test on prestarted, local Gazebo x500 instances."""
+    from mavsdk_grpc import System
+    from mavsdk_grpc.offboard import Attitude, VelocityNedYaw
+    from mavsdk_grpc.telemetry import FlightMode
+
+    ports = sitl_udp_ports(vehicle_count)
+    systems = [System(port=50051 + index) for index in range(vehicle_count)]
+    report = {"udp_ports": ports, "setpoint_hz": SITL_SETPOINT_HZ, "phases": {}}
+    stage = "connect"
+    takeoff_attempted = False
+    try:
+        ids = await _sitl_batch(
+            (_connect_sitl_x500(system, port) for system, port in zip(systems, ports)), 45.0
+        )
+        report["system_ids"] = ids
+        if len(set(ids)) != len(ports):
+            raise RuntimeError("the connected instances must have distinct MAVLink system IDs")
+        stage = "read_hover_thrust"
+        thrusts = await _sitl_batch(
+            (system.param.get_param_float("MPC_THR_HOVER") for system in systems), 5.0
+        )
+        if not all(0.0 < thrust < 1.0 for thrust in thrusts):
+            raise RuntimeError("invalid configured hover thrust")
+        stage = "takeoff"
+        takeoff_attempted = True
+        headings = await _sitl_batch((_takeoff_sitl_x500(system) for system in systems), 30.0)
+        if not all(math.isfinite(heading) for heading in headings):
+            raise RuntimeError("invalid heading from PX4")
+        velocities = [VelocityNedYaw(0.0, 0.0, 0.0, heading) for heading in headings]
+        attitudes = [Attitude(0.0, 0.0, heading, thrust) for heading, thrust in zip(headings, thrusts)]
+        stage = "start_offboard"
+        velocity_rpcs = [system.offboard.set_velocity_ned for system in systems]
+        await _sitl_batch((send(target) for send, target in zip(velocity_rpcs, velocities)), 5.0)
+        await asyncio.sleep(1.2)
+        await _sitl_batch((system.offboard.start() for system in systems), 5.0)
+        for stage, operations, setpoints in (
+            ("velocity", velocity_rpcs, velocities),
+            ("attitude", [system.offboard.set_attitude for system in systems], attitudes),
+        ):
+            phase = await _stream_sitl_setpoints(operations, setpoints)
+            report["phases"][stage] = phase
+            modes = await _sitl_batch(
+                (_sitl_sample(system.telemetry.flight_mode(), lambda _: True) for system in systems), 3.0
+            )
+            phase["all_offboard"] = all(mode == FlightMode.OFFBOARD for mode in modes)
+            if not phase["all_offboard"]:
+                raise RuntimeError("at least one simulator exited Offboard")
+    except Exception as error:
+        report["error"] = f"{stage}: {type(error).__name__} {error}".strip()
+    finally:
+        if takeoff_attempted:
+            try:
+                await _sitl_batch((_land_sitl_x500(system) for system in systems), 35.0)
+                report["all_disarmed"] = True
+            except Exception as error:
+                report["landing_error"] = f"{type(error).__name__} {error}".strip()
+                report["all_disarmed"] = False
+    report["passed"] = (
+        report.get("all_disarmed", False)
+        and "error" not in report and len(report["phases"]) == 2
+        and all(phase["deadline_misses"] == 0 for phase in report["phases"].values())
+    )
+    return report
