@@ -1,0 +1,5 @@
+/.build*/
+/_avionics_core*.pyd
+/_avionics_core*.so
+/_avionics_core*.dylib
+/__pycache__/
